@@ -12,17 +12,17 @@ function initMockData() {
         { title: "Reunião de equipe", time: "09:30", desc: "Planejamento semana de refrigeração", tag: "Reunião", colorBar: "#3b82f6" },
         { title: "Manutenção preventiva", time: "14:00", desc: "Check-up no compressor", tag: "Manutenção", colorBar: "#10b981" }
     ];
-    appointments.set("2026-12-2", sample);
+    appointments.set("2026-12-02", sample);
     
     const sample2 = [
         { title: "Entrega de peças", time: "11:00", desc: "Recebimento de componentes", tag: "Pessoal", colorBar: "#f59e0b" }
     ];
-    appointments.set("2026-12-2", sample2);
+    appointments.set("2026-12-02", sample2);
     
     const sample3 = [
         { title: "Treinamento técnico", time: "15:30", desc: "Novos protocolos", tag: "Reunião", colorBar: "#8b5cf6" }
     ];
-    appointments.set("2026-12-2", sample3);
+    appointments.set("2026-12-02", sample3);
 }
 
 // ---------- Helpers ----------
