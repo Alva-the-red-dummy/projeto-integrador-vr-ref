@@ -1,10 +1,10 @@
 // ---------- Estado Global ----------
-let currentDate = new Date(2026, 3, 10); // abril 2026, dia 10
-let selectedDate = new Date(2026, 3, 10);   // data selecionada
+let currentDate = new Date(2026, 12, 2); // dezembro 2026, dia 10
+let selectedDate = new Date(2026, 12, 2);   // data selecionada
 selectedDate.setHours(0,0,0,0);
 
 // Compromissos simulados: armazenar com chave YYYY-MM-DD
-let appointments = new Map(); // key: "2026-04-10", value: array
+let appointments = new Map(); // key: "2026-12-02", value: array
 
 // ---------- Dados iniciais para demonstração ----------
 function initMockData() {
@@ -12,17 +12,17 @@ function initMockData() {
         { title: "Reunião de equipe", time: "09:30", desc: "Planejamento semana de refrigeração", tag: "Reunião", colorBar: "#3b82f6" },
         { title: "Manutenção preventiva", time: "14:00", desc: "Check-up no compressor", tag: "Manutenção", colorBar: "#10b981" }
     ];
-    appointments.set("2026-04-10", sample);
+    appointments.set("2026-12-2", sample);
     
     const sample2 = [
         { title: "Entrega de peças", time: "11:00", desc: "Recebimento de componentes", tag: "Pessoal", colorBar: "#f59e0b" }
     ];
-    appointments.set("2026-04-15", sample2);
+    appointments.set("2026-12-2", sample2);
     
     const sample3 = [
         { title: "Treinamento técnico", time: "15:30", desc: "Novos protocolos", tag: "Reunião", colorBar: "#8b5cf6" }
     ];
-    appointments.set("2026-04-18", sample3);
+    appointments.set("2026-12-2", sample3);
 }
 
 // ---------- Helpers ----------
