@@ -1,5 +1,5 @@
 // ---------- Estado Global ----------
-let currentDate = new Date(2026, 12, 2); // dezembro 2026, dia 10
+let currentDate = new Date(2026, 12, 2); // dezembro 2026, dia 2
 let selectedDate = new Date(2026, 12, 2);   // data selecionada
 selectedDate.setHours(0,0,0,0);
 
